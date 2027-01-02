@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.2.3"
   latestRelease: "v0.2.3"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:00:01Z
+  collectedAt: 2027-01-02T06:28:33Z
 timeline:
   created: 2024-10-23
   lastCommit: 2026-10-22
@@ -27,7 +27,7 @@ language:
 totalBytes: 91731
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
     openPR: 0
@@ -35,7 +35,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
     openPR: 1
@@ -43,7 +43,7 @@ recent:
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 1
     openPR: 1
@@ -51,15 +51,15 @@ recent:
     openIssue: 1
     commit: 1
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
-    mergedPR: 2
+    mergedPR: 1
     openPR: 1
     closedIssue: 1
     openIssue: 1
     commit: 1
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 5
     openPR: 1
@@ -67,7 +67,7 @@ recent:
     openIssue: 2
     commit: 5
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 3
     mergedPR: 16
     openPR: 1
@@ -83,7 +83,7 @@ total:
   commit: 265
 ---
 path: /home/runner/.x-repo/github.com/hlsxx/tukai
-collectedAt: 2027-01-01T07:00:01Z
+collectedAt: 2027-01-02T06:28:33Z
 loc:
   Rust:
     code: 2438
